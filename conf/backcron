@@ -1,0 +1,6 @@
+# Crontab 配置 - 全量备份每日凌晨 3 点执行
+# 安装: crontab -e 添加以下行（或 crontab conf/backcron）
+#
+# 0 3 * * * /bin/bash /root/mysqldump/bin/backup.sh >> /root/mysqldump/logs/cron.log 2>&1
+
+0 3 * * * /bin/bash /root/mysqldump/bin/backup.sh >> /root/mysqldump/logs/cron.log 2>&1
