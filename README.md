@@ -6,7 +6,9 @@
 
 ```
 mysqldump/
-├── bin/backup.sh      # 统一入口脚本
+├── bin/
+│   ├── backup.sh      # 备份入口
+│   └── restore.sh     # 指定库恢复
 ├── conf/
 │   ├── backup.conf    # 备份配置
 │   └── backcron       # Crontab 示例
@@ -35,6 +37,19 @@ mysqldump/
 /root/mysqldump/bin/backup.sh single hire
 /root/mysqldump/bin/backup.sh single account
 ```
+
+### 3. 指定库恢复
+
+从本地备份文件恢复指定数据库（**仅在测试实例执行**）：
+
+```bash
+# 用法: restore.sh <数据库名> <备份文件路径>
+./bin/restore.sh hire /root/mysqldump/backup/hire_20260306_100000.sql.gz
+./bin/restore.sh project /path/to/project_20260306_120000.sql.gz
+```
+
+- 支持 `.sql.gz` 和 `.sql`；执行前会确认，会先 DROP 再 CREATE 该库后导入
+- ~/.my.cnf 中的用户需具备 DROP/CREATE DATABASE 及导入权限
 
 ## 部署前准备
 

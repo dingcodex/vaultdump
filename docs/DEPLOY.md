@@ -118,6 +118,9 @@ ossutil config
 | AccessKey ID | 阿里云 AccessKey | 在 RAM 控制台创建 |
 | AccessKey Secret | 对应 Secret | 创建时保存 |
 | 语言 | CH/EN | `CH` |
+补充：
+region：cn-shanghai
+endpoint: 直接回车使用默认
 
 **内网访问**（ECS 与 OSS 同地域）：
 

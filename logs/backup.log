@@ -1,0 +1,2 @@
+[2026-03-10 17:20:16] ERROR 数据库不在白名单: hireprod (允许: account project workflow activiti hire_config hire)
+[2026-03-10 17:20:40] ========== 开始恢复: hire 来自 /Users/dingxiang/Downloads/hire_20260310_165841.sql.gz ==========
