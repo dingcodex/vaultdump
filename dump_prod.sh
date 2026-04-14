@@ -15,7 +15,7 @@ backup_file=$3
 
 # MySQL 用户名和密码 (请根据实际情况修改)
 MYSQL_USER="root"
-MYSQL_PASSWORD="p^cpS8Tq5veF"
+MYSQL_PASSWORD="pwd"
 
 # 获取当前日期，格式为YYYYMMDD
 current_date=$(date +%Y%m%d)

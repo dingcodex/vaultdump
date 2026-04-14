@@ -13,7 +13,7 @@ db_name=$1
 current_date=$(date +%Y%m%d)
 
 # 构建mysqldump命令
-mysqldump_command="mysqldump -uroot -pp^cpS8Tq5veF $db_name > /root/mysqldump/${db_name}/${db_name}_${current_date}.sql"
+mysqldump_command="mysqldump -uroot -ppwd $db_name > /root/mysqldump/${db_name}/${db_name}_${current_date}.sql"
 
 # 执行命令
 eval $mysqldump_command
